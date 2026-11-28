@@ -1,0 +1,21 @@
+{
+  "name": "gitleaks-github-secret-scanner",
+  "version": "0.17.0",
+  "description": "Scan GitHub for leaked API keys from 30+ services: Stripe, AWS, OpenAI, Anthropic, Razorpay, Supabase and more. Cloud gitleaks with key pairing.",
+  "mcpServers": {
+    "gitleaks-github-secret-scanner": {
+      "httpUrl": "https://mcp.apify.com?tools=anshumanatrey/gitleaks-github-secret-scanner",
+      "headers": {
+        "Authorization": "Bearer ${APIFY_TOKEN}"
+      }
+    }
+  },
+  "settings": [
+    {
+      "name": "Apify API token",
+      "envVar": "APIFY_TOKEN",
+      "sensitive": true,
+      "description": "From Apify Console, Settings, API & Integrations. Runs bill to this account."
+    }
+  ]
+}
