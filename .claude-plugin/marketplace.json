@@ -1,0 +1,14 @@
+{
+  "name": "gitleaks-github-secret-scanner",
+  "owner": {
+    "name": "Anshuman Atrey",
+    "url": "https://apify.com/anshumanatrey"
+  },
+  "plugins": [
+    {
+      "name": "gitleaks-github-secret-scanner",
+      "source": "./",
+      "description": "Scan GitHub for leaked API keys from 30+ services: Stripe, AWS, OpenAI, Anthropic, Razorpay, Supabase and more. Cloud gitleaks with key pairing."
+    }
+  ]
+}

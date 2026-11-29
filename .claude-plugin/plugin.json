@@ -1,0 +1,13 @@
+{
+  "name": "gitleaks-github-secret-scanner",
+  "displayName": "Gitleaks Cloud - GitHub API Key Hunter & Secret Scanner",
+  "description": "Scan GitHub for leaked API keys from 30+ services: Stripe, AWS, OpenAI, Anthropic, Razorpay, Supabase and more. Cloud gitleaks with key pairing.",
+  "version": "0.17.0",
+  "author": {
+    "name": "Anshuman Atrey",
+    "url": "https://apify.com/anshumanatrey"
+  },
+  "homepage": "https://apify.com/anshumanatrey/gitleaks-github-secret-scanner",
+  "repository": "https://github.com/AnshumanAtrey/gitleaks-github-secret-scanner",
+  "license": "MIT"
+}

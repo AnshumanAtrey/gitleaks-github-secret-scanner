@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "gitleaks-github-secret-scanner": {
+      "type": "http",
+      "url": "https://mcp.apify.com?tools=anshumanatrey/gitleaks-github-secret-scanner"
+    }
+  }
+}
